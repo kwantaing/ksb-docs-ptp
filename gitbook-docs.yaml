@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Provider Training Portal
+  structure:
+    - type: space
+      key: space-1
+      title: Provider Training Portal
+      path: provider-training-portal
+      default: true
+      content:
+        directory: ./provider-training-portal
